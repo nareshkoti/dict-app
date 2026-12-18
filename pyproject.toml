@@ -1,0 +1,22 @@
+[project]
+name = "dict-app"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Naresh K E", email = "kotinaresh03@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+dict-app = "dict_app:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
+
+
+[tool.yapf]
+based_on_style = "pep8"
+spaces_around_default_or_named_assign = true
